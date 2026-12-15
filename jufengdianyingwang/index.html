@@ -1,0 +1,662 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>巨风电影网在线观看_高清影视资源免费在线播放_热门电影电视剧聚合平台</title>
+<meta name="description" content="巨风电影网在线观看，提供高清电影、电视剧、综艺与动漫资源聚合，分类筛选便捷，播放清晰流畅，支持多端访问，随时畅享在线观影。">
+<meta name="keywords" content="巨风电影网在线观看,高清电影在线播放,免费影视资源">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --main:#1565d8;
+  --main-deep:#0c47a1;
+  --accent:#00b3a4;
+  --accent-soft:#e3f7f5;
+  --ink:#15202e;
+  --ink-soft:#4a5a6e;
+  --line:#e2e8f2;
+  --bg:#f5f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(20,50,100,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  background:var(--bg);color:var(--ink);line-height:1.75;
+  font-size:clamp(15px,1.6vw,16px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--main);text-decoration:none}
+h1,h2,h3{line-height:1.35;font-weight:700}
+h1{font-size:clamp(1.5rem,3.4vw,2.3rem)}
+h2{font-size:clamp(1.3rem,2.6vw,1.8rem)}
+h3{font-size:clamp(1.05rem,2vw,1.25rem)}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+section{padding:clamp(38px,6vw,72px) 0}
+.sec-head{margin-bottom:28px;max-width:760px}
+.sec-head .kicker{color:var(--accent);font-weight:700;letter-spacing:.12em;font-size:.8rem;text-transform:uppercase}
+.sec-head p{color:var(--ink-soft);margin-top:10px}
+
+/* ===== header ===== */
+header.site{
+  position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:18px;height:66px}
+.logo{font-weight:800;font-size:1.18rem;color:var(--main-deep);letter-spacing:.02em;white-space:nowrap}
+.logo span{color:var(--accent)}
+nav.main-nav{margin-left:auto}
+nav.main-nav ul{display:flex;gap:4px;list-style:none}
+nav.main-nav a{
+  display:block;padding:8px 12px;border-radius:9px;color:var(--ink-soft);
+  font-size:.92rem;font-weight:500;transition:.2s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{background:var(--accent-soft);color:var(--main-deep);outline:none}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--main);color:#fff;border:0;
+  width:42px;height:38px;border-radius:10px;font-size:1.15rem;cursor:pointer;
+}
+@media (max-width:880px){
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:66px;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none;
+  }
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;padding:10px 5vw 18px;gap:2px}
+  nav.main-nav a{padding:12px 10px;font-size:1rem}
+  .nav-toggle{display:block}
+}
+
+/* ===== hero ===== */
+.hero{
+  background:linear-gradient(140deg,#0c2a5e 0%,#134a9e 55%,#0d7a86 100%);
+  color:#eaf2ff;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% 40%;height:70%;
+  background:radial-gradient(circle,rgba(0,220,200,.32),transparent 70%);pointer-events:none;
+}
+.hero-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:36px;align-items:center;padding:clamp(40px,7vw,80px) 0}
+.hero h1{color:#fff}
+.hero p.lead{margin-top:18px;color:#c9dcf7;font-size:clamp(.95rem,1.8vw,1.08rem);max-width:34em}
+.hero-tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.hero-tags span{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);
+  padding:5px 13px;border-radius:99px;font-size:.82rem;color:#dceaff;
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+.btn{
+  display:inline-block;padding:12px 26px;border-radius:99px;font-weight:600;
+  font-size:.95rem;border:0;cursor:pointer;transition:.22s;
+}
+.btn-primary{background:var(--accent);color:#04262b}
+.btn-primary:hover{background:#00d2c0;transform:translateY(-2px)}
+.btn-ghost{background:transparent;border:1.5px solid rgba(255,255,255,.5);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.hero-art{border-radius:var(--radius);overflow:hidden;box-shadow:0 22px 50px rgba(0,10,30,.45)}
+.hero-art img{aspect-ratio:4/3;object-fit:cover}
+@media (max-width:820px){
+  .hero-inner{grid-template-columns:1fr}
+  .hero-art{order:-1}
+}
+
+/* ===== search & filter ===== */
+.toolbar{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-bottom:26px}
+.search-box{position:relative;flex:1 1 280px}
+.search-box input{
+  width:100%;padding:13px 16px 13px 42px;border-radius:12px;border:1px solid var(--line);
+  background:#fff;font-size:.95rem;color:var(--ink);transition:.2s;
+}
+.search-box input:focus{outline:none;border-color:var(--main);box-shadow:0 0 0 3px rgba(21,101,216,.14)}
+.search-box::before{
+  content:"⌕";position:absolute;left:15px;top:50%;transform:translateY(-52%);
+  color:var(--ink-soft);font-size:1.2rem;
+}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{
+  padding:8px 16px;border-radius:99px;border:1px solid var(--line);background:#fff;
+  color:var(--ink-soft);font-size:.85rem;cursor:pointer;transition:.2s;font-weight:500;
+}
+.chip:hover{border-color:var(--accent);color:var(--main-deep)}
+.chip.active{background:var(--main);border-color:var(--main);color:#fff}
+.no-result{display:none;padding:28px;text-align:center;color:var(--ink-soft);background:#fff;border-radius:var(--radius);border:1px dashed var(--line)}
+
+/* ===== cards ===== */
+.grid-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:22px}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);border:1px solid #eef2f9;
+  transition:transform .25s,box-shadow .25s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 36px rgba(20,50,100,.16)}
+.card .thumb{position:relative;overflow:hidden}
+.card .thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .4s}
+.card:hover .thumb img{transform:scale(1.06)}
+.badge{
+  position:absolute;left:12px;top:12px;background:rgba(4,26,52,.72);color:#fff;
+  font-size:.74rem;padding:3px 10px;border-radius:99px;letter-spacing:.04em;
+}
+.badge.hot{background:rgba(214,80,60,.9)}
+.card-body{padding:16px 18px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card-body h3{font-size:1.05rem;color:var(--ink)}
+.card-body p{font-size:.88rem;color:var(--ink-soft);flex:1}
+.card-meta{display:flex;align-items:center;gap:12px;font-size:.8rem;color:#7b8aa0;margin-top:2px}
+.like-btn{
+  margin-left:auto;background:var(--accent-soft);border:0;color:var(--main-deep);
+  border-radius:99px;padding:6px 13px;font-size:.8rem;font-weight:600;cursor:pointer;transition:.2s;
+}
+.like-btn:hover{background:#c9f2ee}
+.like-btn.liked{background:var(--accent);color:#04262b}
+
+/* ===== intro columns ===== */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.feature-list{list-style:none;display:grid;gap:16px;margin-top:22px}
+.feature-list li{display:flex;gap:14px;align-items:flex-start}
+.feature-list .dot{
+  flex:0 0 34px;height:34px;border-radius:10px;background:var(--accent-soft);
+  color:var(--main-deep);display:grid;place-items:center;font-weight:700;font-size:.85rem;
+}
+.feature-list strong{display:block;font-size:.98rem}
+.feature-list span.desc{color:var(--ink-soft);font-size:.88rem}
+@media (max-width:820px){.split{grid-template-columns:1fr}}
+
+/* ===== rankings ===== */
+.rank-list{display:grid;gap:14px}
+.rank-item{
+  display:grid;grid-template-columns:56px 84px 1fr auto;gap:18px;align-items:center;
+  background:#fff;border-radius:14px;padding:14px 20px;border:1px solid #eef2f9;
+  transition:.22s;
+}
+.rank-item:hover{border-color:var(--accent);box-shadow:0 8px 22px rgba(20,50,100,.09)}
+.rank-no{font-size:1.5rem;font-weight:800;color:#c3cfe0;text-align:center}
+.rank-item:nth-child(1) .rank-no{color:#e0a92b}
+.rank-item:nth-child(2) .rank-no{color:#8fa2bb}
+.rank-item:nth-child(3) .rank-no{color:#c98a5a}
+.rank-item img{width:84px;height:56px;object-fit:cover;border-radius:9px}
+.rank-info strong{display:block;font-size:1rem}
+.rank-info span{font-size:.82rem;color:var(--ink-soft)}
+.rank-score{font-size:.85rem;color:var(--main-deep);font-weight:700;background:var(--accent-soft);padding:5px 13px;border-radius:99px}
+@media (max-width:680px){
+  .rank-item{grid-template-columns:38px 1fr auto;gap:12px;padding:12px 14px}
+  .rank-item img{display:none}
+  .rank-no{font-size:1.2rem}
+}
+
+/* ===== stats ===== */
+.stats{background:linear-gradient(120deg,#0c2a5e,#11418c);color:#dfeaff}
+.stat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:26px;text-align:center}
+.stat-grid strong{display:block;font-size:clamp(1.7rem,3.6vw,2.4rem);color:#fff;font-weight:800}
+.stat-grid span{font-size:.9rem;color:#a9c6ee}
+
+/* ===== faq ===== */
+.faq{max-width:860px;margin:0 auto}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  margin-bottom:12px;padding:0 20px;transition:.2s;
+}
+.faq details[open]{border-color:var(--accent);box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;font-weight:600;padding:17px 0;list-style:none;
+  display:flex;justify-content:space-between;gap:16px;align-items:center;font-size:.98rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--accent);font-size:1.3rem;font-weight:400;transition:.2s}
+.faq details[open] summary::after{content:"−"}
+.faq details p{padding:0 0 18px;color:var(--ink-soft);font-size:.92rem}
+
+/* ===== comment ===== */
+.comment-box{max-width:860px;margin:0 auto}
+.comment-actions{display:flex;gap:10px;margin-bottom:18px;flex-wrap:wrap}
+.small-btn{
+  padding:9px 20px;border-radius:99px;border:1px solid var(--line);background:#fff;
+  cursor:pointer;font-size:.86rem;color:var(--ink-soft);font-weight:500;transition:.2s;
+}
+.small-btn:hover{border-color:var(--main);color:var(--main-deep)}
+.small-btn.on{background:var(--main);border-color:var(--main);color:#fff}
+.comment-list{display:none;gap:14px;flex-direction:column}
+.comment-list.show{display:flex}
+.comment{
+  background:#fff;border-radius:12px;padding:16px 20px;border:1px solid #eef2f9;
+}
+.comment .who{font-size:.86rem;font-weight:700;color:var(--main-deep)}
+.comment p{font-size:.9rem;color:var(--ink-soft);margin-top:6px}
+
+/* ===== toast ===== */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:#12233d;color:#fff;padding:11px 24px;border-radius:99px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ===== footer ===== */
+footer.site{
+  background:#0b1b33;color:#9fb4d1;padding:52px 0 26px;margin-top:20px;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:36px}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:14px}
+footer.site ul{list-style:none;display:grid;gap:9px;font-size:.88rem}
+footer.site a{color:#9fb4d1}
+footer.site a:hover{color:#4fd8cd}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:36px;padding-top:20px;font-size:.8rem;text-align:center;color:#6d84a4}
+@media (max-width:760px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:480px){.foot-grid{grid-template-columns:1fr}}
+
+/* back to top */
+.top-btn{
+  position:fixed;right:22px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  background:var(--main);color:#fff;border:0;cursor:pointer;font-size:1.05rem;
+  box-shadow:0 8px 20px rgba(21,101,216,.35);opacity:0;pointer-events:none;transition:.3s;
+}
+.top-btn.show{opacity:1;pointer-events:auto}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top">巨风<span>电影网</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <ul>
+        <li><a href="#hot">热门推荐</a></li>
+        <li><a href="#library">影视资源</a></li>
+        <li><a href="#feature">观影体验</a></li>
+        <li><a href="#rank">口碑榜单</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#talk">影迷讨论</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <h1>巨风电影网在线观看，高清影视触手可及</h1>
+        <p class="lead">从院线热片到高分剧集，巨风电影网在线观看将电影、电视剧、综艺与动漫资源集中呈现。清晰的分类导航、稳定的播放线路与舒适的页面节奏，让每一次在线观看都更省心。</p>
+        <div class="hero-tags">
+          <span>高清画质</span><span>分类清晰</span><span>多端适配</span><span>更新及时</span>
+        </div>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#library">开始浏览片库</a>
+          <a class="btn btn-ghost" href="#feature">了解观影体验</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="巨风电影网在线观看影院放映厅大银幕场景" loading="eager" width="900" height="675">
+      </div>
+    </div>
+  </section>
+
+  <!-- HOT -->
+  <section id="hot">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Hot Picks</div>
+        <h2>本周热门在线观看推荐</h2>
+        <p>结合播放热度与影迷讨论度整理，以下影片在巨风电影网在线观看页面中关注度较高，适合作为片荒时的优先选择。</p>
+      </div>
+      <div class="grid-cards">
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=600&q=70" alt="巨风电影网在线观看热门电影海报视觉" loading="lazy" width="600" height="375"><span class="badge hot">热度榜首</span></div>
+          <div class="card-body">
+            <h3>长夜归途</h3>
+            <p>一部以归乡为线索的公路剧情片，节奏沉稳、摄影出色，适合安静地看完整个故事。</p>
+            <div class="card-meta"><span>剧情 / 公路</span><button class="like-btn" data-like>♡ <b>128</b></button></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=600&q=70" alt="巨风电影网在线观看科幻题材影片画面" loading="lazy" width="600" height="375"><span class="badge">新片上线</span></div>
+          <div class="card-body">
+            <h3>星轨之外</h3>
+            <p>近未来题材科幻片，围绕一次深空探测任务展开，视听语言与音效设计广受讨论。</p>
+            <div class="card-meta"><span>科幻 / 冒险</span><button class="like-btn" data-like>♡ <b>96</b></button></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=600&q=70" alt="巨风电影网在线观看家庭题材电影画面" loading="lazy" width="600" height="375"><span class="badge">口碑佳作</span></div>
+          <div class="card-body">
+            <h3>四季食光</h3>
+            <p>以一日三餐串联三代人生活的温情作品，食物与亲情交织，细腻而耐看。</p>
+            <div class="card-meta"><span>家庭 / 生活</span><button class="like-btn" data-like>♡ <b>143</b></button></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=600&q=70" alt="巨风电影网在线观看悬疑剧集画面" loading="lazy" width="600" height="375"><span class="badge">剧集热播</span></div>
+          <div class="card-body">
+            <h3>雾港档案</h3>
+            <p>悬疑剧集，以港城旧案为起点逐层推进，线索铺陈扎实，适合连续追更。</p>
+            <div class="card-meta"><span>悬疑 / 剧集</span><button class="like-btn" data-like>♡ <b>87</b></button></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIBRARY with search/filter -->
+  <section id="library">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Library</div>
+        <h2>影视资源分类浏览</h2>
+        <p>输入片名关键词或选择分类标签，即可快速定位想看的影视作品。筛选在本地即时响应，无需刷新页面。</p>
+      </div>
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索片名，例如：星轨、食光、档案" aria-label="搜索影视资源">
+        </div>
+        <div class="chips" id="chips">
+          <button class="chip active" data-cat="all">全部</button>
+          <button class="chip" data-cat="电影">电影</button>
+          <button class="chip" data-cat="电视剧">电视剧</button>
+          <button class="chip" data-cat="动漫">动漫</button>
+          <button class="chip" data-cat="纪录片">纪录片</button>
+        </div>
+      </div>
+      <div class="grid-cards" id="libGrid">
+        <article class="card" data-cat="电影" data-name="长夜归途">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=600&q=70" alt="巨风电影网在线观看电影长夜归途海报" loading="lazy" width="600" height="375"></div>
+          <div class="card-body"><h3>长夜归途</h3><p>公路剧情片，全片以自然光拍摄，返乡路上的每一次停顿都在推进人物关系。</p><div class="card-meta"><span>电影 · 2026</span><button class="like-btn" data-like>♡ <b>128</b></button></div></div>
+        </article>
+        <article class="card" data-cat="电影" data-name="星轨之外">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=600&q=70" alt="巨风电影网在线观看电影星轨之外海报" loading="lazy" width="600" height="375"></div>
+          <div class="card-body"><h3>星轨之外</h3><p>深空探测题材，配乐层次丰富，适合用较好的音响或耳机完整观看。</p><div class="card-meta"><span>电影 · 2026</span><button class="like-btn" data-like>♡ <b>96</b></button></div></div>
+        </article>
+        <article class="card" data-cat="电影" data-name="四季食光">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=600&q=70" alt="巨风电影网在线观看电影四季食光海报" loading="lazy" width="600" height="375"></div>
+          <div class="card-body"><h3>四季食光</h3><p>生活流叙事，围绕厨房与餐桌展开，细节真实，适合与家人一同观看。</p><div class="card-meta"><span>电影 · 2025</span><button class="like-btn" data-like>♡ <b>143</b></button></div></div>
+        </article>
+        <article class="card" data-cat="电视剧" data-name="雾港档案">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=600&q=70" alt="巨风电影网在线观看电视剧雾港档案剧照" loading="lazy" width="600" height="375"></div>
+          <div class="card-body"><h3>雾港档案</h3><p>悬疑剧集共计十二集，每集结尾留有钩子，节奏紧凑，适合连续追看。</p><div class="card-meta"><span>电视剧 · 2026</span><button class="like-btn" data-like>♡ <b>87</b></button></div></div>
+        </article>
+        <article class="card" data-cat="电视剧" data-name="旧城来信">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=600&q=70" alt="巨风电影网在线观看电视剧旧城来信场景" loading="lazy" width="600" height="375"></div>
+          <div class="card-body"><h3>旧城来信</h3><p>年代群像剧，以书信往来推动故事，画面色调与服饰还原度较高。</p><div class="card-meta"><span>电视剧 · 2025</span><button class="like-btn" data-like>♡ <b>64</b></button></div></div>
+        </article>
+        <article class="card" data-cat="动漫" data-name="风之信使">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=600&q=70" alt="巨风电影网在线观看动漫风之信使画面" loading="lazy" width="600" height="375"></div>
+          <div class="card-body"><h3>风之信使</h3><p>原创动画，手绘风格明显，讲述少年与风之间的约定，适合全年龄观看。</p><div class="card-meta"><span>动漫 · 2026</span><button class="like-btn" data-like>♡ <b>73</b></button></div></div>
+        </article>
+        <article class="card" data-cat="纪录片" data-name="海面之下">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=600&q=70" alt="巨风电影网在线观看纪录片海面之下来自海洋的影像" loading="lazy" width="600" height="375"></div>
+          <div class="card-body"><h3>海面之下</h3><p>自然纪录片，镜头长期跟随海洋生态变化，解说克制，画面极具沉浸感。</p><div class="card-meta"><span>纪录片 · 2025</span><button class="like-btn" data-like>♡ <b>58</b></button></div></div>
+        </article>
+        <article class="card" data-cat="电影" data-name="无声钟摆">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=600&q=70" alt="巨风电影网在线观看电影无声钟摆氛围剧照" loading="lazy" width="600" height="375"></div>
+          <div class="card-body"><h3>无声钟摆</h3><p>悬疑剧情片，全片对白不多，靠光影与表演推进，结尾留有余味。</p><div class="card-meta"><span>电影 · 2026</span><button class="like-btn" data-like>♡ <b>45</b></button></div></div>
+        </article>
+      </div>
+      <div class="no-result" id="noResult">没有找到匹配的影视资源，换个关键词或切换分类试试。</div>
+    </div>
+  </section>
+
+  <!-- FEATURE -->
+  <section id="feature">
+    <div class="wrap split">
+      <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=900&q=70" alt="巨风电影网在线观看舒适的观影设备与播放界面" loading="lazy" width="900" height="600">
+      <div>
+        <div class="sec-head">
+          <div class="kicker">Experience</div>
+          <h2>为什么选择巨风电影网在线观看</h2>
+          <p>巨风电影网在线观看更看重页面组织的清晰度与观看过程的连贯性，让找片、看片、回顾片单形成顺畅的闭环。</p>
+        </div>
+        <ul class="feature-list">
+          <li><span class="dot">01</span><div><strong>分类导航清晰</strong><span class="desc">电影、电视剧、动漫、纪录片按类型与年份分层，减少逐页翻找的时间。</span></div></li>
+          <li><span class="dot">02</span><div><strong>画面与音轨稳定</strong><span class="desc">播放线路经过整理，切换清晰度时保持画面与声音同步，观看更流畅。</span></div></li>
+          <li><span class="dot">03</span><div><strong>多端自适应</strong><span class="desc">手机、平板与桌面端均可正常浏览，页面元素随屏幕宽度自动调整。</span></div></li>
+          <li><span class="dot">04</span><div><strong>片单持续更新</strong><span class="desc">每周补充新上线内容，并在推荐位标注热度与口碑标签，便于快速判断。</span></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats">
+    <div class="wrap">
+      <div class="stat-grid">
+        <div><strong>12000+</strong><span>整理收录影视条目</span></div>
+        <div><strong>45</strong><span>细分内容分类</span></div>
+        <div><strong>7×24</strong><span>片库更新维护</span></div>
+        <div><strong>4.8</strong><span>影迷综合评分</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RANK -->
+  <section id="rank">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Ranking</div>
+        <h2>影迷口碑榜单</h2>
+        <p>榜单依据巨风电影网在线观看页面的收藏、讨论与完成观看比例综合排序，每周更新一次。</p>
+      </div>
+      <div class="rank-list">
+        <div class="rank-item"><div class="rank-no">1</div><img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=300&q=60" alt="巨风电影网在线观看榜单第一长夜归途" loading="lazy" width="300" height="200"><div class="rank-info"><strong>长夜归途</strong><span>公路剧情 · 完成观看率 86%</span></div><div class="rank-score">9.2 分</div></div>
+        <div class="rank-item"><div class="rank-no">2</div><img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=300&q=60" alt="巨风电影网在线观看榜单第二四季食光" loading="lazy" width="300" height="200"><div class="rank-info"><strong>四季食光</strong><span>家庭生活 · 完成观看率 83%</span></div><div class="rank-score">9.0 分</div></div>
+        <div class="rank-item"><div class="rank-no">3</div><img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=300&q=60" alt="巨风电影网在线观看榜单第三星轨之外" loading="lazy" width="300" height="200"><div class="rank-info"><strong>星轨之外</strong><span>科幻冒险 · 完成观看率 79%</span></div><div class="rank-score">8.8 分</div></div>
+        <div class="rank-item"><div class="rank-no">4</div><img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=300&q=60" alt="巨风电影网在线观看榜单第四雾港档案" loading="lazy" width="300" height="200"><div class="rank-info"><strong>雾港档案</strong><span>悬疑剧集 · 完成观看率 76%</span></div><div class="rank-score">8.7 分</div></div>
+        <div class="rank-item"><div class="rank-no">5</div><img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=300&q=60" alt="巨风电影网在线观看榜单第五风之信使" loading="lazy" width="300" height="200"><div class="rank-info"><strong>风之信使</strong><span>原创动画 · 完成观看率 74%</span></div><div class="rank-score">8.6 分</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">FAQ</div>
+        <h2>关于在线观看的常见问题</h2>
+        <p>整理影迷在巨风电影网在线观看过程中经常遇到的疑问，点击问题即可展开查看说明。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>巨风电影网在线观看需要注册账号吗？</summary>
+          <p>浏览片库与查看影片介绍无需注册。若希望保存收藏片单、参与讨论，可按页面提示完成简单的账号注册流程。</p>
+        </details>
+        <details>
+          <summary>播放时画面卡顿可以怎么处理？</summary>
+          <p>建议先切换至更低的清晰度档位，或检查当前网络环境。若同一影片的某条线路持续异常，可在播放页切换其他线路再试。</p>
+        </details>
+        <details>
+          <summary>片库内容多久更新一次？</summary>
+          <p>片库通常每周集中更新，热门剧集会在更新日同步调整推荐位。具体上线时间以页面展示的分类标签为准。</p>
+        </details>
+        <details>
+          <summary>可以在手机上观看吗？</summary>
+          <p>可以。巨风电影网在线观看页面采用响应式布局，手机与平板均可正常浏览和播放，建议在稳定的无线网络环境下观看。</p>
+        </details>
+        <details>
+          <summary>如何快速找到想看的类型？</summary>
+          <p>使用片库板块的搜索框输入片名关键词，或直接点击电影、电视剧、动漫、纪录片等分类标签，即可完成筛选。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- TALK / COMMENT -->
+  <section id="talk">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Discussion</div>
+        <h2>影迷讨论与观影笔记</h2>
+        <p>来自影迷的简短观后感，涵盖剧情、镜头与配乐等角度，帮助你判断是否值得优先观看。</p>
+      </div>
+      <div class="comment-box">
+        <div class="comment-actions">
+          <button class="small-btn" id="toggleComments">展开影迷评论</button>
+          <button class="small-btn" id="copyLink">复制本页链接</button>
+          <button class="small-btn" id="shareTip">分享给朋友</button>
+        </div>
+        <div class="comment-list" id="commentList">
+          <div class="comment"><div class="who">北岸观片</div><p>《长夜归途》后半段的雨夜长镜头很有记忆点，在巨风电影网在线观看时画面细节保留得不错。</p></div>
+          <div class="comment"><div class="who">蓝色胶片</div><p>《四季食光》适合周末慢慢看，厨房里的声音设计很用心，家庭氛围自然不做作。</p></div>
+          <div class="comment"><div class="who">深夜放映员</div><p>《雾港档案》前四集铺线索略慢，坚持看到第七集之后会明显加速，整体值得追。</p></div>
+          <div class="comment"><div class="who">风里有剧</div><p>纪录片《海面之下》的配色与解说节奏都很舒服，适合安静的时候完整观看。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>巨风电影网</h3>
+        <p style="font-size:.88rem">巨风电影网在线观看，聚合电影、电视剧、动漫与纪录片资源，注重分类清晰与观看体验，为影迷提供一站式影视浏览入口。</p>
+      </div>
+      <div>
+        <h3>内容分类</h3>
+        <ul>
+          <li><a href="#library">高清电影在线观看</a></li>
+          <li><a href="#library">热播电视剧聚合</a></li>
+          <li><a href="#library">原创动漫专区</a></li>
+          <li><a href="#library">自然与人文纪录片</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>快捷入口</h3>
+        <ul>
+          <li><a href="#hot">本周热门推荐</a></li>
+          <li><a href="#rank">影迷口碑榜单</a></li>
+          <li><a href="#faq">常见问题解答</a></li>
+          <li><a href="#talk">影迷讨论区</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">© 2026 巨风电影网在线观看 · 内容信息以页面展示为准</div>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast">已复制</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"巨风电影网在线观看",
+  "url":"https://example.com/",
+  "description":"巨风电影网在线观看，提供高清电影、电视剧、综艺与动漫资源聚合，分类清晰，支持多端访问。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* mobile nav */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){mainNav.classList.remove('open');navToggle.setAttribute('aria-expanded','false');}
+  });
+
+  /* toast */
+  var toast=document.getElementById('toast'),toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  /* likes */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('b');
+      var n=parseInt(num.textContent,10);
+      if(btn.classList.toggle('liked')){
+        num.textContent=n+1;btn.firstChild.nodeValue='♥ ';
+      }else{
+        num.textContent=Math.max(0,n-1);btn.firstChild.nodeValue='♡ ';
+      }
+    });
+  });
+
+  /* library filter */
+  var searchInput=document.getElementById('searchInput');
+  var chips=document.getElementById('chips');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#libGrid .card'));
+  var noResult=document.getElementById('noResult');
+  var currentCat='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(c){
+      var name=(c.getAttribute('data-name')||'').toLowerCase();
+      var cat=c.getAttribute('data-cat');
+      var catOk=(currentCat==='all'||cat===currentCat);
+      var qOk=(q===''||name.indexOf(q)>-1);
+      if(catOk&&qOk){c.style.display='';shown++;}
+      else{c.style.display='none';}
+    });
+    noResult.style.display=shown===0?'block':'none';
+  }
+  chips.addEventListener('click',function(e){
+    var btn=e.target.closest('.chip');
+    if(!btn)return;
+    chips.querySelectorAll('.chip').forEach(function(b){b.classList.remove('active');});
+    btn.classList.add('active');
+    currentCat=btn.getAttribute('data-cat');
+    applyFilter();
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* comments */
+  var toggleBtn=document.getElementById('toggleComments');
+  var commentList=document.getElementById('commentList');
+  toggleBtn.addEventListener('click',function(){
+    var open=commentList.classList.toggle('show');
+    toggleBtn.classList.toggle('on',open);
+    toggleBtn.textContent=open?'收起影迷评论':'展开影迷评论';
+  });
+
+  /* copy link */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('本页链接已复制');},function(){showToast('复制失败，请手动复制地址栏');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('本页链接已复制');}catch(err){showToast('复制失败，请手动复制');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* share */
+  document.getElementById('shareTip').addEventListener('click',function(){
+    showToast('分享提示：把本页链接发送给朋友即可一起观影');
+  });
+
+  /* back to top */
+  var topBtn=document.getElementById('topBtn');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>400){topBtn.classList.add('show');}else{topBtn.classList.remove('show');}
+  },{passive:true});
+  topBtn.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+</body>
+                                                                                                       </html>
